@@ -1,10 +1,13 @@
 {
   "name": "iterola",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "private": false,
   "description": "Iterola CLI — manage clients, services, and appointments of your business from the terminal",
   "license": "Apache-2.0",
-  "repository": "github:iterola/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iterola/cli.git"
+  },
   "homepage": "https://www.iterola.com/",
   "author": "Iterola",
   "type": "module",
@@ -17,7 +20,7 @@
   },
   "main": "./dist/index.js",
   "bin": {
-    "iterola": "./bin/iterola.js"
+    "iterola": "bin/iterola.js"
   },
   "engines": {
     "node": ">=18.0.0"

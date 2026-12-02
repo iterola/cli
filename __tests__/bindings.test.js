@@ -73,6 +73,8 @@ it('binds login identity and supplies the business read verification callback', 
   })
   expect(login()).toBe(token)
   expect(mocks.login).toHaveBeenCalledExactlyOnceWith({
+    productName: 'Iterola',
+    colorPrimary: '#7371FC',
     binaryName: 'iterola',
     appUrl: 'https://app.iterola.com',
     getApiUrl,

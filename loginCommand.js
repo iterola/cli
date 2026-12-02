@@ -1,6 +1,7 @@
 /* Copyright 2025 Iterola LLC */
 import loginCommand from '@monorepool/agentfirst/loginCommand.js'
 
+import brand from './brand.js'
 import __module1 from './constants.js'
 import getApiUrl from './getApiUrl.js'
 import packageJson from './package.json' with { type: 'json' }
@@ -42,6 +43,7 @@ async function verify() {
 // with instructions instead of hanging on a prompt or opening a browser.
 export default () =>
   loginCommand({
+    ...brand,
     binaryName,
     appUrl,
     getApiUrl,
